@@ -13,7 +13,7 @@ CCMCamis1246,Amis,23.0917,121.348,amis1246,,,,,,,,,,,Eastern Asia,East Asia
 CCMCanga1288,Angami Naga,25.6841,93.8668,anga1288,,,,,,,,,,,Indian Subcontinent,South Asia
 CCMCanta1255,Antankarana Malagasy,-13.2164,49.2402,anta1255,,,,,,,,,,,Western Indian Ocean,Southern Africa
 CCMCanti1245,Antigua and Barbuda Creole English,17.068263,-61.821863,anti1245,,,,,,,,,,,Caribbean,Caribbean
-CCMCarab1395,Arabic,28.507551830840796,33.4868100331096,arab1395,,,,,,,,,,,Western Asia,Northern Africa
+CCMCarab1395,Arabic,28.293689418964068,35.871537655605096,arab1395,,,,,,,,,,,Arabian Peninsula,Northern Africa
 CCMCarhu1242,Arhuaco,10.7018,-73.6363,arhu1242,,,,,,,,,,,Western South America,Northwestern South America
 CCMCarom1237,Aromanian,40.616,21.2,arom1237,,,,,,,,,,,Southeastern Europe,Southeastern Europe
 CCMCatay1247,Atayal,24.5209,121.388,atay1247,,,,,,,,,,,Eastern Asia,East Asia
@@ -25,7 +25,7 @@ CCMCbafu1246,Bafut,6.14153,10.1194,bafu1246,,,,,,,,,,,West-Central Tropical Afri
 CCMCbaic1239,Baic,26.383899999999997,99.82655,baic1239,,,,,,,,,,,China,East Asia
 CCMCbali1278,Balinese,-8.35714,115.075,bali1278,,,,,,,,,,,Malesia,Southeast Asia
 CCMCbamb1264,Bambenzele,3.6515,17.2713,bamb1264,,,,,,,,,,,West-Central Tropical Africa,Central Africa
-CCMCbant1295,Bantu A-B10-B20-B30,2.0415592232505344,11.906256146109017,bant1295,,,,,,,,,,,West-Central Tropical Africa,Central Africa
+CCMCbant1295,Bantu A-B10-B20-B30,1.9926603618336267,11.916364018781413,bant1295,,,,,,,,,,,West-Central Tropical Africa,Central Africa
 CCMCbard1255,Bardi,-16.6274,122.906,bard1255,,,,,,,,,,,Australia,Australia
 CCMCbasq1248,Basque,43.2787,-1.31622,basq1248,,,,,,,,,,,Southwestern Europe,Western Europe
 CCMCbava1246,Bavarian,47.9232,13.246,bava1246,,,,,,,,,,,Middle Europe,Central Europe
@@ -50,7 +50,7 @@ CCMCcent2127,Central Alaskan Yupik,60.3062,-161.486,cent2127,,,,,,,,,,,Subarctic
 CCMCcent2131,Central Tarahumara,27.5648,-107.154,cent2131,,,,,,,,,,,Mexico,Northern Mexico
 CCMCcent2142,Central Aymara,-17.0,-68.5,cent2142,,,,,,,,,,,Western South America,Central Andes
 CCMCcent2194,Central Moroccan Berber,32.7415,-2.40872,cent2194,,,,,,,,,,,Northern Africa,Northern Africa
-CCMCcent2225,Central Sudanic,4.293051212935224,27.949921102438214,cent2225,,,,,,,,,,,West-Central Tropical Africa,Central Africa
+CCMCcent2225,Central Sudanic,4.289168255873029,27.957044036266026,cent2225,,,,,,,,,,,West-Central Tropical Africa,Central Africa
 CCMCchac1249,Cha'palaa,0.71489,-79.0508,chac1249,,,,,,,,,,,Western South America,Northwestern South America
 CCMCchad1249,Chadian Arabic,14.67,13.5,chad1249,,,,,,,,,,,West Tropical Africa,Central Africa
 CCMCchak1266,Chakma,23.00148,92.339,chak1266,,,,,,,,,,,Indian Subcontinent,South Asia
@@ -76,7 +76,7 @@ CCMCdhuw1249,Dhuwal,-12.7825,136.008,dhuw1249,,,,,,,,,,,Australia,Australia
 CCMCdizi1235,Dizin,6.1405,35.5763,dizi1235,,,,,,,,,,,Northeast Tropical Africa,Eastern Africa
 CCMCdjap1238,Djapu,-12.879764,136.417978,djap1238,,,,,,,,,,,Australia,Australia
 CCMCdomi1242,Dominican Spanish,40.4414,-1.11788,domi1242,,,,,,,,,,,Southwestern Europe,Caribbean
-CCMCdrav1251,Dravidian,22.000694930590036,79.45764897410312,drav1251,,,,,,,,,,,Indian Subcontinent,South Asia
+CCMCdrav1251,Dravidian,21.964766157386393,79.42081766069236,drav1251,,,,,,,,,,,Indian Subcontinent,South Asia
 CCMCduma1252,Duma (Karanga),-17.20849,29.75725,duma1252,,,,,,,,,,,South Tropical Africa,Southern Africa
 CCMCduma1253,Duma,-0.91927,13.0046,duma1253,,,,,,,,,,,West-Central Tropical Africa,Western Africa
 CCMCdutc1256,Dutch,52.0,5.0,dutc1256,,,,,,,,,,,Middle Europe,Western Europe
@@ -187,7 +187,7 @@ CCMClatv1249,Latvian,56.826108,24.309118,latv1249,,,,,,,,,,,Eastern Europe,Easte
 CCMCless1242,Lesser Antillean French Creole,16.25,-61.57,less1242,,,,,,,,,,,Caribbean,Caribbean
 CCMClioo1240,Li'o,-8.68615,121.832,lioo1240,,,,,,,,,,,Malesia,Southeast Asia
 CCMClith1251,Lithuanian,55.1429,23.9601,lith1251,,,,,,,,,,,Eastern Europe,Eastern Europe
-CCMClito1235,Litoka,2.69,19.24,lito1235,,,,,,,,,,,West-Central Tropical Africa,Central Africa
+CCMClito1235,Litoka,2.01175,18.80849,lito1235,,,,,,,,,,,West-Central Tropical Africa,Central Africa
 CCMClowe1445,Lower Northern English,53.0,-1.0,lowe1445,,,,,,,,,,,Northern Europe,British Isles
 CCMClowg1239,Low German,52.675131666666665,10.368006666666666,lowg1239,,,,,,,,,,,Middle Europe,Central Europe
 CCMCloya1239,Loyalty Islands,-21.0166,167.261,loya1239,,,,,,,,,,,Southwestern Pacific,Melanesia
@@ -301,13 +301,13 @@ CCMCroma1327,Romanian,46.3913,24.2256,roma1327,,,,,,,,,,,Southeastern Europe,Sou
 CCMCruka1240,Rukai,22.7738,120.844,ruka1240,,,,,,,,,,,Eastern Asia,East Asia
 CCMCruss1263,Russian,59.0,50.0,russ1263,,,,,,,,,,,Eastern Europe,Eastern Europe
 CCMCruss1264,Russia Buriat,50.85331,105.5637,russ1264,,,,,,,,,,,Siberia,North Asia
-CCMCsaam1281,Saami,66.85222408924136,25.62257648920228,saam1281,,,,,,,,,,,Northern Europe,Scandinavia
+CCMCsaam1281,Saamic,66.83674166666665,24.70449166666667,saam1281,,,,,,,,,,,Northern Europe,Scandinavia
 CCMCsain1246,Saint Lucian Creole French,15.3947,-61.3641,sain1246,,,,,,,,,,,Caribbean,Caribbean
 CCMCsamo1305,Samoan,-13.92,-171.83,samo1305,,,,,,,,,,,Southwestern Pacific,Polynesia
 CCMCsana1297,San Andres Creole English,12.55352,-81.70425,sana1297,,,,,,,,,,,Caribbean,Central America
 CCMCsanb1242,San Blas Kuna,9.15686,-78.3075,sanb1242,,,,,,,,,,,Central America,Central America
 CCMCsara1340,Saramaccan,4.54729,-54.0238,sara1340,,,,,,,,,,,Northern South America,Amazon and Orinoco
-CCMCsard1257,Sardinian,39.773300000000006,9.06946,sard1257,,,,,,,,,,,Southwestern Europe,Southern Europe
+CCMCsard1257,Southern Romance,39.773300000000006,9.06946,sard1257,,,,,,,,,,,Southwestern Europe,Southern Europe
 CCMCscot1245,Scottish Gaelic,56.7574,-5.24366,scot1245,,,,,,,,,,,Northern Europe,British Isles
 CCMCselk1253,Selkup,59.9409,82.3004,selk1253,,,,,,,,,,,Siberia,North Asia
 CCMCsene1264,Seneca,42.56,-77.53,sene1264,,,,,,,,,,,Northeastern U.S.A.,Eastern Woodlands

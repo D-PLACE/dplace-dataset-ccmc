@@ -5,7 +5,7 @@ cldfbench download cldfbench_ccmc.py
 ```
 
 ```shell
-cldfbench makecldf cldfbench_ccmc.py --with-zenodo --with-cldfreadme --glottolog-version v5.2
+cldfbench makecldf cldfbench_ccmc.py --with-zenodo --with-cldfreadme --glottolog-version v5.4
 pytest
 ```
 
@@ -32,5 +32,5 @@ Adapt CHANGELOG.md.
 Add, commit and push all changes.
 
 ```shell
-dplace release cldfbench_carneiro4.py vX.Y
+dplace release cldfbench_ccmc.py vX.Y
 ```

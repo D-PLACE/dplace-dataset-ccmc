@@ -1,6 +1,13 @@
 # Changes
 
 
+## [v3.3]
+
+Dataset re-created 
+- using Glottolog v5.4 as reference and
+- running pydplcace v4.
+
+
 ## [v3.2]
 
 Dataset re-created using Glottolog v5.2 as reference.
